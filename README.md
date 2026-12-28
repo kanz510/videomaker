@@ -1,11 +1,11 @@
-# HD Vẽ Tay – Du Học Hải Dương
+# HD Vẽ Tay – Bảo Him
 
 Phần mềm làm **video vẽ tay du học** (dọc 9:16, cho TikTok / Reels) chỉ từ một kịch bản.
 Chỉ làm một việc, nhưng làm cho thật đẹp:
 
 - Một tấm bảng lớn, máy quay lia theo lời đọc, cuối video lùi ra xem toàn cảnh.
 - Nét đen là chính, chỉ tô màu ở hình mở đầu và hình chốt. Chữ quan trọng viết tay màu đỏ.
-- Bàn tay cầm bút **Du Học Hải Dương** vẽ từng nét và viết từng chữ.
+- Bàn tay cầm bút **Bảo Him** vẽ từng nét và viết từng chữ.
 - Máy quay phóng nhanh vào chỗ quan trọng (con số, ngày tháng, từ khoá).
 - Tự khoanh tròn con số, tự gạch chéo hình khi có chữ "miễn / không / bỏ", tự gạch chân từ khoá.
 - Giọng đọc VieNeu-TTS (nam hoặc nữ), có **từ điển phát âm** cho từ tiếng Anh và tên trường.
@@ -26,7 +26,7 @@ Có TOPIK cấp bốn, sắp không cần chứng minh tài chính khi xin visa 
 Một: người có TOPIK cấp bốn được miễn chứng minh tài chính khi xin visa du học.
 
 Bạn có TOPIK cấp mấy? | Comment hoặc inbox nhé! @logo
-Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox Du Học Hải Dương để được tư vấn lộ trình.
+Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox Bảo Him để được tư vấn lộ trình.
 ```
 
 - Dòng đầu của Ô: chữ viết lên bảng, `chữ to | chữ nhỏ`. Chữ to tối đa khoảng 18 ký tự.
